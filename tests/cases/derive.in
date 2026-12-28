@@ -1,0 +1,8 @@
+LSYSTEM examples/dragon.lsys
+DERIVE 0
+DERIVE 1
+DERIVE 3
+LSYSTEM examples/plant.lsys
+DERIVE 1
+DERIVE 999
+EXIT

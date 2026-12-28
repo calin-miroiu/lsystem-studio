@@ -1,0 +1,16 @@
+UNDO
+REDO
+DERIVE 1
+LSYSTEM examples/dragon.lsys
+LSYSTEM examples/plant.lsys
+UNDO
+DERIVE 1
+REDO
+DERIVE 1
+UNDO
+LSYSTEM examples/hilbert.lsys
+REDO
+UNDO
+UNDO
+UNDO
+EXIT

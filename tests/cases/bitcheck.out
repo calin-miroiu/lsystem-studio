@@ -1,0 +1,5 @@
+Created image 2x1
+Warning: pixel at (0, 0) may be read as (0, 0, 0)
+Warning: pixel at (1, 0) may be read as (0, 0, 0)
+Created image 1x1
+Warning: pixel at (0, 0) may be read as (255, 255, 255)

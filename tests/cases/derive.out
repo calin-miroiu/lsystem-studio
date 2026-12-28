@@ -1,0 +1,7 @@
+Loaded examples/dragon.lsys (L-system with 2 rules)
+FX
+FX+YF+
+FX+YF++-FX-YF++-FX+YF+--FX-YF+
+Loaded examples/plant.lsys (L-system with 2 rules)
+F+[[X]-X]-F[-FX]+X
+Derivation too long

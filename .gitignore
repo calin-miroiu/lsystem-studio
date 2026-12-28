@@ -1,0 +1,4 @@
+build/
+lsystem-studio
+*.ppm
+!tests/cases/*.ppm

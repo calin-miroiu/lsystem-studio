@@ -1,0 +1,16 @@
+SAVE x.ppm
+BITCHECK
+TURTLE 0 0 1 0 90 1 1 2 3
+LOAD missing.ppm
+LOAD README.md
+LSYSTEM missing.lsys
+FONT missing.bdf
+FONT README.md
+NEW 0 10 0 0 0
+NEW a b
+NEW 4 4 0 0 0
+TURTLE 0 0 1 0 90 1 1 2 3
+TYPE "A" 0 0 1 2 3
+TYPE no quotes
+HELLO there
+SAVE missing/dir/x.ppm
